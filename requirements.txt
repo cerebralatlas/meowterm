@@ -1,0 +1,7 @@
+# MeowTerm - Interactive Terminal Cats
+# This project uses only Python standard library
+# No external dependencies required
+
+# For development (optional):
+# black>=22.0.0  # Code formatter
+# pytest>=7.0.0  # Testing framework
